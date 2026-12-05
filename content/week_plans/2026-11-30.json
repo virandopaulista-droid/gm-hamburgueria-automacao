@@ -111,7 +111,10 @@
           "file": "4E5B9BE9-0D89-4199-B7A6-586037C805D4.jpg",
           "type": "image"
         }
-      ]
+      ],
+      "posted": true,
+      "posted_at": "2026-12-05T19:31:17",
+      "posting_error": "Falha parcial/total ao publicar -- verificar manualmente o que saiu de verdade. Erro: comando falhou (exit 1): ['bash', '/home/runner/work/gm-hamburgueria-automacao/gm-hamburgueria-automacao/scripts/post_story_all.sh', '/home/runner/gdrive/Agência BEEF MTK/Clientes /GM - Hamburgueria /STORIES /Brenda - Stories /4E5B9BE9-0D89-4199-B7A6-586037C805D4.jpg']"
     },
     {
       "date": "2026-12-06",

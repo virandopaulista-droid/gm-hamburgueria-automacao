@@ -12,8 +12,8 @@
     {
       "file": "32.png",
       "type": "image",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-07T02:46:05"
     },
     {
       "file": "33.png",
@@ -139,14 +139,14 @@
     {
       "file": "GM HAMBÚRGUERIA  ARTESANAL (7).png",
       "type": "image",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-07T02:46:05"
     },
     {
       "file": "GM HAMBÚRGUERIA  ARTESANAL (16).png",
       "type": "image",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-07T02:46:05"
     },
     {
       "file": "GM HAMBÚRGUERIA  ARTESANAL.png",
@@ -315,8 +315,8 @@
     {
       "file": "CA0C0A08-E7E9-4757-89F5-5106DF401B4B.jpg",
       "type": "image",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-07T02:46:05"
     },
     {
       "file": "175ACE69-CE25-4D57-9174-FA97FBEAE5B5.jpg",
@@ -412,8 +412,8 @@
     {
       "file": "6.jpg",
       "type": "image",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-07T02:46:05"
     },
     {
       "file": "7.jpg",
@@ -448,8 +448,8 @@
     {
       "file": "12.jpg",
       "type": "image",
-      "used": false,
-      "used_at": null
+      "used": true,
+      "used_at": "2026-12-07T02:46:05"
     },
     {
       "file": "13.jpg",
@@ -584,8 +584,8 @@
     {
       "file": "33.mp4",
       "type": "video",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-07T02:46:05",
       "locked_weekday": "quarta"
     },
     {

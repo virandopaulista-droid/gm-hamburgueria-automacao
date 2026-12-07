@@ -1,0 +1,97 @@
+{
+  "week_start": "2026-12-21",
+  "status": "pending_approval",
+  "generated_at": "2026-12-07T02:45:58",
+  "posts": [
+    {
+      "date": "2026-12-21",
+      "weekday": "segunda",
+      "slot": "story",
+      "items": [
+        {
+          "file": "32D439FA-4644-4402-9D22-1473BC0D9207.jpg",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "weekday": "terca",
+      "slot": "story",
+      "items": [
+        {
+          "file": "GM HAMBÚRGUERIA  ARTESANAL (2).mp4",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "weekday": "quarta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "11.jpg",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "weekday": "quinta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "175ACE69-CE25-4D57-9174-FA97FBEAE5B5.jpg",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "weekday": "sexta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "GM HAMBÚRGUERIA  ARTESANAL 70.png",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "weekday": "sexta",
+      "slot": "reel",
+      "items": [
+        {
+          "file": "Burger novo de frango narrado.mp4",
+          "folder": "Abril 26",
+          "drive_folder_id": "1CnkmyPSs4C_WqYv8sUocq2V9-HehU83B"
+        }
+      ],
+      "caption_text": "Cada lanche com a sua personalidade! 🍔🔥 Dá uma olhada na variedade que a GM prepara pra você, sempre fresquinho, sempre com capricho. Qual desses é a sua cara?\n\n📍 GM Hamburgueria Artesanal\n⏰ Delivery: todos os dias, das 11h às 01h\n👉 Peça já o seu!"
+    },
+    {
+      "date": "2026-12-26",
+      "weekday": "sabado",
+      "slot": "story",
+      "items": [
+        {
+          "file": "64f4b957b2ab4a189d53dad7c4032ad9.mov",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "weekday": "domingo",
+      "slot": "story",
+      "items": [
+        {
+          "file": "14.jpg",
+          "type": "image"
+        }
+      ]
+    }
+  ]
+}

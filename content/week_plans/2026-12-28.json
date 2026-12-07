@@ -1,0 +1,112 @@
+{
+  "week_start": "2026-12-28",
+  "status": "pending_approval",
+  "generated_at": "2026-12-07T02:46:05",
+  "posts": [
+    {
+      "date": "2026-12-28",
+      "weekday": "segunda",
+      "slot": "story",
+      "items": [
+        {
+          "file": "32.png",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "weekday": "terca",
+      "slot": "story",
+      "items": [
+        {
+          "file": "GM HAMBÚRGUERIA  ARTESANAL (16).png",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "weekday": "quarta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "33.mp4",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "weekday": "quinta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "12.jpg",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "weekday": "sexta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "CA0C0A08-E7E9-4757-89F5-5106DF401B4B.jpg",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "weekday": "sexta",
+      "slot": "feed",
+      "items": [
+        {
+          "file": "IMG_8091.HEIC",
+          "folder": "Ano 2026/Julho 26"
+        },
+        {
+          "file": "IMG_5230.HEIC",
+          "folder": "Ano 2026/Janeiro"
+        },
+        {
+          "file": "IMG_5269.HEIC",
+          "folder": "Ano 2026/Janeiro"
+        },
+        {
+          "file": "IMG_8092.HEIC",
+          "folder": "Ano 2026/Julho 26"
+        },
+        {
+          "file": "IMG_5189.HEIC",
+          "folder": "Ano 2026/Janeiro"
+        }
+      ],
+      "caption_text": "Cada lanche com a sua personalidade! 🍔🔥 Dá uma olhada na variedade que a GM prepara pra você, sempre fresquinho, sempre com capricho. Qual desses é a sua cara?\n\n📍 GM Hamburgueria Artesanal\n⏰ Delivery: todos os dias, das 11h às 01h\n👉 Peça já o seu!"
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "sabado",
+      "slot": "story",
+      "items": [
+        {
+          "file": "GM HAMBÚRGUERIA  ARTESANAL (7).png",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "weekday": "domingo",
+      "slot": "story",
+      "items": [
+        {
+          "file": "6.jpg",
+          "type": "image"
+        }
+      ]
+    }
+  ]
+}

@@ -45,7 +45,8 @@
           "file": "12.jpg",
           "type": "image"
         }
-      ]
+      ],
+      "skipped": true
     },
     {
       "date": "2027-01-01",

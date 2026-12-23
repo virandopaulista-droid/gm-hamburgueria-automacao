@@ -57,7 +57,8 @@
           "file": "CA0C0A08-E7E9-4757-89F5-5106DF401B4B.jpg",
           "type": "image"
         }
-      ]
+      ],
+      "skipped": true
     },
     {
       "date": "2027-01-01",
